@@ -1,0 +1,181 @@
+{
+  "date": "2026-07-09",
+  "rows": [
+    {
+      "date": "2026-07-09",
+      "teamName": "삼성 라이온즈",
+      "no": "29",
+      "name": "백정현",
+      "pos": "투수",
+      "reasonCategory": "부상/재활",
+      "reasonDetail": "왼쪽 이두근 불편(부상)으로 1군 엔트리 말소",
+      "status": "확인",
+      "confidence": "높음",
+      "evidenceQuote": "또 베테랑 좌완 백정현이 이날 1군 엔트리에서 말소됐다. 박진만 감독은 \"백정현 선수는 이두근이 불편해서 엔트리에서 말소했다\"고 전했다.",
+      "sources": [
+        {
+          "title": "삼성 부상 날벼락, 최지광 굴곡근 손상-백정현 이두근 불편...'뇌진탕' 류지혁, \"거동 불편, 귀가시켰다\"",
+          "url": "http://www.osen.co.kr/article/G1112836762",
+          "outlet": "OSEN",
+          "publishedAt": "2026-07-09"
+        },
+        {
+          "title": "김지찬 햄스트링, 디아즈 어지럼증…1위 결정전인데 삼성 주전이 벌써",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=827401",
+          "outlet": "SPOTV NEWS",
+          "publishedAt": "2026-07-09"
+        },
+        {
+          "title": "'뇌진탕 증세' 류지혁, 1군 말소 없이 귀가 조처⋯왜?",
+          "url": "https://www.etoday.co.kr/news/view/2602226",
+          "outlet": "이투데이",
+          "publishedAt": "2026-07-09"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-09",
+      "teamName": "삼성 라이온즈",
+      "no": "13",
+      "name": "이성규",
+      "pos": "외야수",
+      "reasonCategory": "부진/컨디션 난조",
+      "reasonDetail": "7월 2일 '사실상 마지막 기회'로 콜업됐으나 7월 3~8일 대타·대수비로만 나와 연속 삼진과 병살타 등 부진을 거듭한 끝에 7월 9일 백정현과 함께 1군 엔트리에서 말소",
+      "status": "확인",
+      "confidence": "중간",
+      "evidenceQuote": "결국 그동안의 부진을 증명하듯, 7월 9일 백정현과 함께 1군 엔트리에서 말소되었다.",
+      "sources": [
+        {
+          "title": "이성규/선수 경력/2026년 - 나무위키",
+          "url": "https://namu.wiki/w/%EC%9D%B4%EC%84%B1%EA%B7%9C/%EC%84%A0%EC%88%98%20%EA%B2%BD%EB%A0%A5/2026%EB%85%84",
+          "outlet": "나무위키",
+          "publishedAt": "2026-07-09"
+        },
+        {
+          "title": "삼성 라이온즈/2026년/7월 - 나무위키 (7월 9일 등록·말소: 등록 김재상·정재훈 / 말소 백정현·이성규)",
+          "url": "https://namu.wiki/w/%EC%82%BC%EC%84%B1%20%EB%9D%BC%EC%9D%B4%EC%98%A8%EC%A6%88/2026%EB%85%84/7%EC%9B%94",
+          "outlet": "나무위키",
+          "publishedAt": "2026-07-09"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-09",
+      "teamName": "두산 베어스",
+      "no": "15",
+      "name": "최주형",
+      "pos": "투수",
+      "reasonCategory": "엔트리 조정(2군)",
+      "reasonDetail": "아시아쿼터 좌완 타카다 타쿠토의 1군 등록에 따른 엔트리 조정으로 함께 말소됨 (추정)",
+      "status": "확인",
+      "confidence": "낮음",
+      "evidenceQuote": "엔트리 변동: 최주형 말소, 타카다 타쿠토 등록.",
+      "sources": [
+        {
+          "title": "박준순·안재석·박찬호·강승호 다 터졌다!…두산 전반기 5위 마무리",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=827412",
+          "outlet": "스포티비뉴스",
+          "publishedAt": "2026-07-09"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-09",
+      "teamName": "SSG 랜더스",
+      "no": "90",
+      "name": "이준기",
+      "pos": "투수",
+      "reasonCategory": "미확인",
+      "reasonDetail": "관련 보도 미발견. 7월 7일 1군 등록, 7월 9일 1군 말소 로스터 이동 자체는 확인되나(등록 후 등판 기록 없음), 말소 사유를 명시한 뉴스 기사를 찾지 못함. 같은 날(7/9) SSG의 말소 보도는 에레디아(부상)에 집중되어 있고 이준기의 사유는 언급 없음.",
+      "status": "미확인",
+      "confidence": "낮음",
+      "evidenceQuote": "",
+      "sources": [
+        {
+          "title": "SSG 랜더스/2026년/7월 - 나무위키 (7월 9일 등록·말소: 말소 27 에레디아, 90 이준기)",
+          "url": "https://namu.wiki/w/SSG%20%EB%9E%9C%EB%8D%94%EC%8A%A4/2026%EB%85%84/7%EC%9B%94",
+          "outlet": "나무위키",
+          "publishedAt": "2026-07-09"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-09",
+      "teamName": "SSG 랜더스",
+      "no": "27",
+      "name": "에레디아",
+      "pos": "외야수",
+      "reasonCategory": "부상/재활",
+      "reasonDetail": "왼쪽 어깨 회전근개 손상(그레이드 1~2, 미세 손상~부분 파열)으로 1군 엔트리 말소, 2주 뒤 재검진 예정",
+      "status": "확인",
+      "confidence": "높음",
+      "evidenceQuote": "9일 SSG 구단은 에레디아를 1군 엔트리에서 말소했다. 구단에 따르면 에레디아는 왼쪽 어깨 회전근개 손상(그레이드 1~2ㆍ미세 손상~부분 파열) 소견을 받았으며, 정확한 상태를 확인하기 위해 2주 뒤 재검진을 받을 예정이다.",
+      "sources": [
+        {
+          "title": "'타점 3위' 에레디아 1군 말소⋯SSG \"복귀 시점 어려워\"",
+          "url": "https://www.etoday.co.kr/news/view/2602237",
+          "outlet": "이투데이",
+          "publishedAt": "2026-07-09"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-09",
+      "teamName": "키움 히어로즈",
+      "no": "40",
+      "name": "박진형",
+      "pos": "투수",
+      "reasonCategory": "엔트리 조정(2군)",
+      "reasonDetail": "팔꿈치 재활을 마친 좌완 유망주 정현우를 1군에 등록하면서 자리 정리를 위해 투수 박진형과 배동현을 함께 말소한 엔트리 조정",
+      "status": "확인",
+      "confidence": "중간",
+      "evidenceQuote": "키움은 9일 수원 KT위즈파크에서 열린 2026 신한 SOL KBO리그 KT와의 전반기 마지막 경기를 앞두고 좌완 투수 정현우를 1군 엔트리에 등록했다. 대신 투수 배동현과 박진형을 말소하며 엔트리를 조정했다.",
+      "sources": [
+        {
+          "title": "[핌in수원] '키움 기대주' 정현우, 팔꿈치 부상 털고 95일 만에 1군 복귀",
+          "url": "https://www.newspim.com/news/view/20260709001302",
+          "outlet": "뉴스핌",
+          "publishedAt": "2026-07-09"
+        },
+        {
+          "title": "'팔꿈치 부상 회복' 키움 정현우, 3개월 만에 1군 복귀",
+          "url": "https://www.news1.kr/sports/baseball/6223471",
+          "outlet": "뉴스1",
+          "publishedAt": "2026-07-09"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-09",
+      "teamName": "키움 히어로즈",
+      "no": "61",
+      "name": "배동현",
+      "pos": "투수",
+      "reasonCategory": "엔트리 조정(2군)",
+      "reasonDetail": "부상 재활을 마친 정현우를 1군에 등록하면서 그 자리를 만들기 위해 배동현이 박진형과 함께 엔트리 조정 차원에서 말소됨(전날 7월 8일 KT전 선발 등판).",
+      "status": "확인",
+      "confidence": "높음",
+      "evidenceQuote": "키움은 9일 수원 KT위즈파크에서 열린 2026 신한 SOL KBO리그 KT와의 전반기 마지막 경기를 앞두고 좌완 투수 정현우를 1군 엔트리에 등록했다. 대신 투수 배동현과 박진형을 말소하며 엔트리를 조정했다.",
+      "sources": [
+        {
+          "title": "[핌in수원] '키움 기대주' 정현우, 팔꿈치 부상 털고 95일 만에 1군 복귀",
+          "url": "https://www.newspim.com/news/view/20260709001302",
+          "outlet": "뉴스핌",
+          "publishedAt": "2026-07-09"
+        },
+        {
+          "title": "키움 정현우, 1군 복귀...전반기 마지막 kt전서 중간 투수 대기",
+          "url": "http://www.maniareport.com/view.php?ud=202607091839565942dad9f33a29_19",
+          "outlet": "마니아타임즈",
+          "publishedAt": "2026-07-09"
+        },
+        {
+          "title": "키움 정현우, 부상 털고 전반기 최종전 맞춰 1군 복귀",
+          "url": "https://www.yna.co.kr/view/AKR20260709183600007",
+          "outlet": "연합뉴스",
+          "publishedAt": "2026-07-09"
+        }
+      ]
+    }
+  ]
+}

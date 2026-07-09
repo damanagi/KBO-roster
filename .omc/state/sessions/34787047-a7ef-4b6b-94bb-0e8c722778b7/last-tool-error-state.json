@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"timeout 150 node -e '\\nimport(\\\"./lib/scrape.mjs\\\").then(async(m)=>{\\n  const t=Date.now();\\n  const teams=await m.scrapeMalso();\\n  let total=0;\\n  for(const[c,v]of Object.entries(teams))...",
+  "error": "Exit code 127\n(eval):1: command not found: timeout",
+  "timestamp": "2026-07-09T14:58:34.836Z",
+  "retry_count": 2
+}

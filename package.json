@@ -1,0 +1,16 @@
+{
+  "name": "kbo-malso-webapp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "KBO 타구단 말소 현황·사유 조회 데모 웹앱 (팀 담당자 로컬 실행형)",
+  "scripts": {
+    "start": "node server.mjs",
+    "postinstall": "playwright install chromium"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.70.0",
+    "express": "^4.21.0",
+    "playwright": "^1.49.0"
+  }
+}

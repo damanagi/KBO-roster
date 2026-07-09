@@ -1,0 +1,5 @@
+# Netlify: 정적 데모(샘플+UI+CSV)만 호스팅한다.
+# 실시간 수집(Playwright)·사유조사(웹검색)는 Netlify 서버리스에서 돌릴 수 없어
+# 로컬 실행(node server.mjs) 또는 Node 호스팅(Railway 등)에서만 동작한다.
+[build]
+  publish = "public"
